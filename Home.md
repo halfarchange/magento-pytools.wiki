@@ -1,6 +1,6 @@
 Welcome to the magento-pytools wiki!
 
-'''php
+```php
 /**
  * Class similar to the basics of Drupal views that can retrieve selected fields from nodes but much faster
  *
@@ -22,4 +22,4 @@ Welcome to the magento-pytools wiki!
  * Please note however that in this case if the request had to be cut in several SQL request (such as > 61 joins or several group bys...), this wont be done
  * this does not happen with getRecords that automatically cut and batch the SQL to retrieve a record with more than NB_JOIN_MAX fields requested
  */
-'''
+```
